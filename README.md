@@ -1,6 +1,6 @@
 # Damien Nerrière
 
-**Architecte Logiciel & Développeur Cloud** — Disponible en CDI dès septembre 2025  
+**Architecte Logiciel & Développeur Cloud** — Disponible en CDI dès septembre 2026  
 📍 La Bernardière · 📧 damien.nerri@gmail.com · [LinkedIn](https://www.linkedin.com/in/damien-nerriere-605ab7221/)
 
 ---
