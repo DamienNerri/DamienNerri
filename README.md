@@ -1,6 +1,6 @@
 # Damien Nerrière
 
-**Architecte Logiciel & Développeur Cloud** — Disponible en CDI dès septembre 2026  
+**Architecte Logiciel & Développeur Cloud** — Disponible en CDI dès septembre 2025  
 📍 La Bernardière · 📧 damien.nerri@gmail.com · [LinkedIn](https://www.linkedin.com/in/damien-nerriere-605ab7221/)
 
 ---
@@ -60,12 +60,6 @@ Stack : Docker · Shell · GitHub Actions
 
 ---
 
-## 📊 Stats GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DamienNerri&show_icons=true&theme=dark&hide_border=true&locale=fr)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DamienNerri&layout=compact&theme=dark&hide_border=true)
-
----
 
 > 💬 *"Curieux de nature, j'aime construire des outils concrets qui résolvent de vrais problèmes — du pipeline Cloud à l'agent IA local."*
 
