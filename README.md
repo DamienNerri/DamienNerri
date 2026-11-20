@@ -1,6 +1,6 @@
 # Damien Nerrière
 
-**Architecte Logiciel & Développeur Cloud** — Disponible en CDI dès septembre 2025  
+**Architecte Logiciel & Développeur Cloud** — Disponible immédiatement (CDI)  
 📍 La Bernardière · 📧 damien.nerri@gmail.com · [LinkedIn](https://www.linkedin.com/in/damien-nerriere-605ab7221/)
 
 ---
@@ -8,16 +8,16 @@
 ## 🧰 Stack technique
 
 **Cloud & DevOps**
-`AWS (S3, Lambda, DynamoDB)` `Terraform` `Docker` `GitHub Actions`
+`AWS (EC2, S3, Lambda, DynamoDB, IAM)` `Terraform` `Docker` `Kubernetes` `ArgoCD` `Prometheus / Grafana` `GitHub Actions`
 
 **Langages**
-`Python` `Java` `WLangage` `SQL`
+`Python` `Java` `C# / ASP.NET Core` `Go` `WLangage` `SQL`
 
 **Bases de données**
-`PostgreSQL` `MySQL` `SQL Server`
+`PostgreSQL (pgvector)` `MySQL` `SQL Server` `Qdrant`
 
 **Intelligence Artificielle**
-`LLM` `RAG` `LlamaIndex` `Qdrant` `Ollama` `Analyse d'image`
+`LLM` `RAG` `LlamaIndex` `Ollama` `Ragas` `MCP` `OCR` `Analyse d'image`
 
 **Outils**
 `Git` `Jira` `Kiro`
@@ -27,11 +27,27 @@
 ## 🚀 Projets
 
 ### 🤖 [local-rag-agent](https://github.com/DamienNerri/local-rag-agent)
-Agent RAG 100% local pour interroger des documents PDF en langage naturel.  
+RAG 100 % local pour interroger des documents PDF (y compris scannés) en langage naturel, sans qu'aucune donnée ne quitte la machine. Évalué avec Ragas.  
 Stack : Python · LlamaIndex · Qdrant · Ollama · Docker · OCR (Tesseract)
 
+### ☸️ [k8s-microservices-gitops](https://github.com/DamienNerri/k8s-microservices-gitops)
+Application microservices déployée sur Kubernetes en GitOps : CI/CD, autoscaling (HPA), RBAC, NetworkPolicy et observabilité.  
+Stack : Kubernetes · ArgoCD · FastAPI · PostgreSQL · Prometheus · Grafana
+
+### 🏨 [online-booking-system](https://github.com/DamienNerri/online-booking-system)
+Système de réservation distribué (hôtels/vols) sans surréservation sous forte concurrence, grâce au verrouillage transactionnel, avec répartition de charge multi-nœuds.  
+Stack : C# · ASP.NET Core · PostgreSQL · Nginx · Docker
+
+### ☁️ [aws-infra-terraform](https://github.com/DamienNerri/aws-infra-terraform)
+Infrastructure AWS multi-environnements (staging / production) en modules Terraform, déployée par GitHub Actions.  
+Stack : Terraform · AWS (VPC, EC2, S3, IAM) · GitHub Actions
+
+### 📝 [Mira](https://github.com/DamienNerri/Mira)
+Gestion de notes avec enrichissement automatique (tags, résumé, embeddings), recherche hybride full-text + vectorielle et serveur MCP pour agents IA.  
+Stack : Go · PostgreSQL · pgvector · MCP
+
 ### 🐳 [docker-python-exec](https://github.com/DamienNerri/docker-python-exec)
-Image Docker générique pour exécuter n'importe quel projet Python — auto-détection du point d'entrée et des dépendances, CI/CD avec GitHub Actions.  
+Image Docker générique pour exécuter n'importe quel projet Python, avec détection automatique du point d'entrée et des dépendances.  
 Stack : Docker · Shell · GitHub Actions
 
 ---
@@ -54,12 +70,11 @@ Stack : Docker · Shell · GitHub Actions
 
 ## 🎓 Formation
 
-- **Titre RNCP Niveau 7** — Mastère Expert en ingénierie du développement et en architecture logicielle · *ESGI Nantes* (diplôme prévu sept. 2026)
+- **Titre RNCP Niveau 7** — Mastère Expert en ingénierie du développement et en architecture logicielle · *ESGI Nantes* (diplômé 2026)
 - **Licence Développeur Général** — *CNAM Cholet*
 - **BTS SIO** (Solutions Logicielles et Applications Métiers) — *Esupec Cholet*
 
 ---
-
 
 > 💬 *"Curieux de nature, j'aime construire des outils concrets qui résolvent de vrais problèmes — du pipeline Cloud à l'agent IA local."*
 
